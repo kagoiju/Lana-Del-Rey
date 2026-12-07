@@ -26,6 +26,8 @@ Lana starts in the waiting state. Run a console project from the IDE to see the 
 
 For build reactions, enable HTML build logs in the compiler settings and rebuild. Check that the project produces a file ending in `_build_log.html`. The script searches Desktop and Documents under your Windows profile. If your project is elsewhere (including OneDrive), edit `$ProjectsDir` at the top of lana_companion.ps1, for example `@("D:\Projects")`. A build without a running program shows its result for about three seconds.
 
+ENJOY xoxo
+
 | Waiting | Running / OK | Warning | Error |
 | --- | --- | --- | --- |
 | ![Waiting](companion/idle.png) | ![Running / OK](companion/ok.png) | ![Warning](companion/warning.png) | ![Error](companion/error.png) |
